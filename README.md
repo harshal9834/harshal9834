@@ -1,160 +1,143 @@
-# Hi, I'm Harshal Mahajan 👋
+<div align="center">
+
+# Harshal Mahajan
 
 ### Aspiring AI Engineer | Agentic AI Developer | Full-Stack Developer
 
-I am a B.Tech Information Technology student passionate about building intelligent applications using Generative AI, Agentic AI, and modern software engineering.
+**Building intelligent applications with Generative AI, Agentic AI, and modern software engineering.**
 
-I enjoy transforming real-world problems into scalable technology solutions and continuously exploring emerging technologies.
+[![GitHub](https://img.shields.io/badge/GitHub-harshal9834-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshal9834)
 
-- 🔭 Exploring **Generative AI, Agentic AI, LLMs and MCP**
-- 🤖 Building intelligent applications with **LangChain and LangGraph**
-- 💻 Interested in **AI Engineering and Full-Stack Development**
-- 🌱 Currently exploring **Docker, DevOps and SRE fundamentals**
-- 🎯 Goal: Build impactful AI-powered products and scalable systems.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## About Me
+
+I am a B.Tech Information Technology student at JSPM RSCOE, Pune, interested in developing practical software products and AI-powered solutions.
+
+- Exploring **Generative AI, Agentic AI, LLMs, and Model Context Protocol (MCP)**
+- Building applications with **LangChain, LangGraph, and Python**
+- Interested in **AI engineering, backend development, and full-stack systems**
+- Currently expanding my knowledge of **Docker, DevOps, and SRE**
+- Motivated by solving real-world problems through technology
+
+## Technical Skills
 
 ### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts" alt="Python, Java, JavaScript, TypeScript" />
+</p>
 
-
-
-\
-
-
-### AI / Machine Learning
-
-
-
-
-
-\
-
+### AI, LLMs & Agentic AI
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/LLMs-333333?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-6B46C1?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</p>
 
 ### Backend & Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,react" alt="FastAPI, Spring, Node.js, React" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
 
+### Databases, Cloud & Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,docker,aws,git,github,vscode" alt="PostgreSQL, MongoDB, SQLite, Docker, AWS, Git, GitHub, VS Code" />
+</p>
 
-
-
-\
-
-
-### Databases & Cloud
-
-
-
-\
-
-
-### Tools & Development
-
-
-
-\
-
-
----
-
-## 🧠 My Technical Ecosystem
+## Technical Focus
 
 ```mermaid
 flowchart TD
-    A["AI Engineering"] --> B["Generative AI"]
+    A["Software & AI Engineering"] --> B["Generative AI"]
     A --> C["Agentic AI"]
-    A --> D["Software Engineering"]
-    B --> E["LLMs | RAG | Fine-tuning"]
-    C --> F["MCP | LangGraph | AI Agents"]
-    D --> G["Backend | Frontend | APIs"]
-    G --> H["Databases | Cloud | DevOps"]
+    A --> D["Full-Stack Development"]
+    B --> E["LLMs · RAG · Model Integration"]
+    C --> F["MCP · LangGraph · AI Agents"]
+    D --> G["APIs · Frontend · Backend"]
+    G --> H["Databases · Cloud · DevOps"]
 ```
 
----
+## Featured Projects
 
-## 🚀 Featured Projects
+> Update the repository links below with the exact URLs of each project before publishing.
 
-### 1. BriefReady AI
+| Project | Overview | Focus |
+|---|---|---|
+| **BriefReady AI** | Project-brief generation platform for freelancers and small teams. | AI integration · Full-stack |
+| **VerityMeet AI** | Agentic meeting research assistant for meeting insights and action items. | Agentic AI · LangGraph · MCP |
+| **DisputePilot AI** | AI-assisted payment dispute resolution platform. | Generative AI · Agentic workflows |
+| **Resume Analyzer** | Resume analysis and extraction of skills, experience, projects, and education. | LangChain · LLMs · Vector search |
+| **Smart Attendance System** | Application for managing and tracking student attendance. | Java · Spring Boot |
 
-AI-powered website brief generation platform designed to help freelancers and small teams create structured project briefs.
+- [BriefReady AI — Repository](YOUR_BRIEFREADY_REPOSITORY_URL)
+- [VerityMeet AI — Repository](YOUR_VERITYMEET_REPOSITORY_URL)
+- [DisputePilot AI — Repository](YOUR_DISPUTEPILOT_REPOSITORY_URL)
+- [Resume Analyzer — Repository](YOUR_RESUME_ANALYZER_REPOSITORY_URL)
+- [Smart Attendance System — Repository](YOUR_ATTENDANCE_REPOSITORY_URL)
 
-**Focus:** AI Integration | Full-Stack Development
+## GitHub Overview
 
-### 2. VerityMeet AI
+<div align="center">
 
-An Agentic AI-powered meeting research assistant designed to generate useful meeting insights and support smarter workflows.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshal9834&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal9834&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 
-**Focus:** Agentic AI | LangGraph | MCP
+<br/>
 
-### 3. DisputePilot AI
+<img width="70%" src="https://streak-stats.demolab.com?user=harshal9834&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-An AI-powered payment dispute resolution platform focused on simplifying dispute workflows.
+</div>
 
-**Focus:** Generative AI | Agentic Workflows
+## Experience & Highlights
 
-### 4. Resume Analyzer
+- Junior Project Developer internship at **Vulnuris Security Solutions LLP**
+- Worked across full-stack development, APIs, databases, and frontend development
+- Gained practical exposure to **AWS S3** and **AWS SES**
+- Collaborated on Agentic AI hackathon projects and AI-powered applications
 
-An intelligent resume analysis application that extracts technical skills, work experience, projects and education using LLM-powered processing.
+## Currently Learning
 
-**Focus:** LangChain | RAG | Vector Databases
+- Docker and containerization
+- DevOps practices and CI/CD
+- Site Reliability Engineering fundamentals
+- Advanced AI agent architectures
+- Scalable backend systems and system design
 
-### 5. Smart Student Attendance Management System
+## Connect With Me
 
-A full-stack attendance management application developed to streamline student attendance tracking.
+<div align="center">
 
-**Focus:** Java | Spring Boot
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="YOUR_INSTAGRAM_URL">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="YOUR_LEETCODE_URL">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+<a href="YOUR_YOUTUBE_URL">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-> 📌 Replace the project links below with your actual repository URLs.
-
-| Project          | Repository                                     |
-| ---------------- | ---------------------------------------------- |
-| BriefReady AI    | [View Project](https://github.com/harshal9834) |
-| VerityMeet AI    | [View Project](https://github.com/harshal9834) |
-| DisputePilot AI  | [View Project](https://github.com/harshal9834) |
-| Resume Analyzer  | [View Project](https://github.com/harshal9834) |
-| Smart Attendance | [View Project](https://github.com/harshal9834) |
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=harshal9834&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=harshal9834\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="170"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshal9834&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harshal9834\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170"/> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=harshal9834&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=harshal9834\&theme=tokyonight\&hide_border=true)" width="70%"/> \</p>
-
----
-
-## 🏆 Achievements & Experience
-
-- Completed a Junior Project Developer internship at **Vulnuris Security Solutions LLP**.
-- Worked on full-stack development, APIs, databases and frontend development.
-- Gained experience with AWS S3 and SES.
-- Built and explored multiple AI-powered applications.
-- Participated in Agentic AI hackathon projects.
-
----
-
-## 🌱 Currently Learning
-
-- Docker and Containerization
-- DevOps Fundamentals
-- Site Reliability Engineering (SRE)
-- Advanced AI Agent Architectures
-- Scalable Backend Systems
+</div>
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
 
-I'm always interested in connecting with developers, AI enthusiasts and people building innovative technology.
+**Turning ideas into intelligent, scalable, real-world solutions.**
 
-\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="YOUR_INSTAGRAM_URL">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>   \</a>   \<a href="YOUR_LEETCODE_URL">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>   \</a>   \<a href="YOUR_YOUTUBE_URL">     \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)"/>   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+Thanks for visiting my profile.
 
----
-
-\<p align="center">
-&#x20; \<b>💡 "Turning Ideas into Intelligent, Scalable and Real-World Solutions."\</b>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Let's build something amazing together.
-\</p>
+</div>
